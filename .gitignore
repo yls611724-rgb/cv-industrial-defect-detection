@@ -1,0 +1,65 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.so
+.Python
+
+# =========================
+# Virtual environments
+# =========================
+.venv/
+venv/
+env/
+
+# =========================
+# IDE and system files
+# =========================
+.idea/
+.vscode/
+.DS_Store
+
+# =========================
+# Datasets
+# =========================
+datasets/*
+
+# 保留数据集配置文件
+!datasets/NEU-YOLO/
+datasets/NEU-YOLO/*
+!datasets/NEU-YOLO/neu.yaml
+
+# =========================
+# Training runs and model weights
+# =========================
+runs/
+*.pt
+*.pth
+*.onnx
+*.engine
+
+# =========================
+# Cache and temporary files
+# =========================
+.cache/
+*.cache
+*.log
+*.tmp
+
+# =========================
+# Large batch inference outputs
+# =========================
+outputs/predictions/inference/
+# =========================
+# Batch error-analysis visualizations
+# =========================
+outputs/error_analysis/baseline_predictions/
+outputs/error_analysis/gt_vs_prediction/
+outputs/error_analysis/low_conf_predictions/
+
+outputs/error_analysis_640/gt_vs_prediction/
+outputs/error_analysis_640/low_conf_predictions/
+
+outputs/error_analysis_no_mosaic/gt_vs_prediction/
+outputs/error_analysis_no_mosaic/low_conf_predictions/

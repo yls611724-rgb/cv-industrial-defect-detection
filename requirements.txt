@@ -1,0 +1,10 @@
+ultralytics==8.4.251
+torch==2.16.0
+torchvision==0.29.2
+numpy==2.5.5
+opencv-python==5.1.0.95
+pandas==3.1.2
+matplotlib==3.11.2
+Pillow==13.0.0
+scipy==1.18.1
+scikit-learn==1.10.0
